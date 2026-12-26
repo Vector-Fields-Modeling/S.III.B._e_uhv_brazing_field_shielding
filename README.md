@@ -1,6 +1,6 @@
 # Electrostatic Field Shielding Simulation for UHV Brazed Joints
 
-This component implements the 2D computational modeling and logarithmic electric field intensity mapping $\(\ln(E)\)$ to confirm **electrostatic joint shielding** across the ultra-high vacuum (UHV) brazed interfaces. It evaluates high-field concentration zones at the active electrode tips against interior Faraday attenuation, verifying that external feedthrough welds remain protected from parasitic field emission under $+50.0\ \mathrm{kV}$ operation.
+This component implements the 2D computational modeling and logarithmic electric field intensity mapping $\ln(E)$ to confirm **electrostatic joint shielding** across the ultra-high vacuum (UHV) brazed interfaces. It evaluates high-field concentration zones at the active electrode tips against interior Faraday attenuation, verifying that external feedthrough welds remain protected from parasitic field emission under $+50.0\ \mathrm{kV}$ operation.
 
 ## 📊 Visual Output
 
@@ -11,7 +11,7 @@ The script renders a high-resolution (300 DPI) 2D filled contour heatmap (*Figur
 
 ## 🛠️ Technical Details & Specifications
 
-* **Mathematical Foundations:** Computes vectorial field superposition along the divergent Rogowski nozzle flare combined with the Morin focal apex field $\(E_{\mathrm{peak}} \propto \exp(9.70)\)$, applying spatial attenuation masks (`cavity_atten`) inside the hollow anode and solid cathode interiors over a $320 \times 220$ meshgrid.
+* **Mathematical Foundations:** Computes vectorial field superposition along the divergent Rogowski nozzle flare combined with the Morin focal apex field $\(E_{\text{peak}} \propto e^{9.70}$), applying spatial attenuation masks (`cavity_atten`) inside the hollow anode and solid cathode interiors over a $320 \times 220$ meshgrid.
 * **Core Dependencies:** `numpy`, `matplotlib`.
 * **Execution Paradigm:** Generates a publication-ready contour plot at 300 DPI using `matplotlib.pyplot.contourf` with custom annotations and callout markers.
 
