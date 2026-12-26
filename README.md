@@ -4,7 +4,7 @@ This component implements the 2D computational modeling and logarithmic electric
 
 ## 📊 Visual Output
 
-The script renders a high-resolution (300 DPI) 2D filled contour heatmap (Figure S. III. 9) over the $(z, r)$ domain bounded between $\ln(E) = 4.8$ and $10.04$:
+The script renders a high-resolution (300 DPI) 2D filled contour heatmap (*Figure S. III. 9*) over the $(z, r)$ domain bounded between $\ln(E) = 4.8$ and $10.04$:
 * **Active High-Field Peaks:** Resolves the Rogowski throat rim peak ($\ln(E) = 10.04$ at $z = 0\ \mathrm{mm}$, $r = \pm 0.932\ \mathrm{mm}$), the symmetric throat center cancellation null ($\ln(E) \approx 6.44$), and the Morin focal apex $P$ peak ($\ln(E) = 9.70$ at $z = d_{\mathrm{gap}}$, $r = \pm 0.2154\ \mathrm{mm}$).
 * **Cathode & Anode Shielded Welds:** Confirms low field intensities at the grounded cathode rear plane joint ($\ln(E_{\mathrm{weld}}) \approx 6.1$ at $z = -15.0\ \mathrm{mm}$) and the $+50\ \mathrm{kV}$ eccentric rear shoulder joint ($\ln(E_{\mathrm{weld}}) \approx 6.4$), preventing parasitic emission.
 * **Hollow Faraday Cavity Attenuation:** Visualizes the electrostatic field drop-off inside the hollow Morin anode cavity and solid Rogowski cathode body ($\ln(E) \sim 5.0 - 6.8$).
